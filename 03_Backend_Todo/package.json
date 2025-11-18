@@ -1,0 +1,21 @@
+{
+  "name": "backend-todo-api",
+  "version": "1.0.0",
+  "description": "Simple To-Do CRUD API with Express and local JSON storage",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js"
+  },
+  "keywords": [
+    "express",
+    "todo",
+    "crud",
+    "api"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  }
+}
